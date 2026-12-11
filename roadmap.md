@@ -26,3 +26,7 @@
 - [ ] Add reduced-motion-aware scroll polish and improve section navigation
 - [ ] Update sharing metadata and provide the requested social preview and sitemap
 - [ ] Verify the rendered portfolio at mobile, tablet, and desktop sizes
+- [ ] Update GitHub and LinkedIn links across the portfolio
+- [ ] Connect featured project cards to verified GitHub repositories
+- [ ] Replace the CV used for viewing and downloading
+- [ ] Verify profile, project, resume-viewing, and resume-download destinations

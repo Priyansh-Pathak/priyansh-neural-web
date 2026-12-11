@@ -2,9 +2,10 @@ import { ArrowDown, ArrowUpRight, Download } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin, Mail } from "lucide-react";
+import resumeAsset from "@/assets/CV_Priyansh-4.pdf.asset.json";
 
 const profilePhoto = "/website_photo.jpeg";
-const resumeUrl = "/resume-priyansh-pathak.pdf";
+const resumeUrl = resumeAsset.url;
 
 const Hero = () => {
   const navigate = useNavigate();
@@ -47,8 +48,8 @@ const Hero = () => {
             </div>
 
             <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-muted-foreground">
-              <a className="flex items-center gap-1.5 hover:text-primary" href="https://github.com/pripat1008" target="_blank" rel="noreferrer"><Github className="h-4 w-4" />GitHub</a>
-              <a className="flex items-center gap-1.5 hover:text-primary" href="https://linkedin.com/in/pripat1008" target="_blank" rel="noreferrer"><Linkedin className="h-4 w-4" />LinkedIn</a>
+              <a className="flex items-center gap-1.5 hover:text-primary" href="https://github.com/Priy ansh-Pathak" target="_blank" rel="noreferrer"><Github className="h-4 w-4" />GitHub</a>
+              <a className="flex items-center gap-1.5 hover:text-primary" href="https://www.linkedin.com/in/priyansh-pathak-503a1722b/" target="_blank" rel="noreferrer"><Linkedin className="h-4 w-4" />LinkedIn</a>
               <a className="flex items-center gap-1.5 hover:text-primary" href="mailto:pripat1008@gmail.com"><Mail className="h-4 w-4" />Email</a>
               <Button variant="link" className="h-auto p-0 text-muted-foreground hover:text-primary" onClick={() => navigate("/resume")}>View CV</Button>
             </div>

@@ -1,7 +1,8 @@
 import { Download, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useNavigate } from "react-router-dom";
-const resumeUrl = "/resume-priyansh-pathak.pdf";
+import resumeAsset from "@/assets/CV_Priyansh-4.pdf.asset.json";
+const resumeUrl = resumeAsset.url;
 
 const ResumeViewer = () => {
   const navigate = useNavigate();

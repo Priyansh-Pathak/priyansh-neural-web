@@ -5,7 +5,7 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 interface Repo { id: number; name: string; description: string | null; html_url: string; stargazers_count: number; forks_count: number; language: string | null; }
 interface User { public_repos: number; followers: number; }
-const USERNAME = "pripat1008";
+const USERNAME = "Priy ansh-Pathak";
 
 const GitHub = () => {
   const { ref, isVisible } = useScrollAnimation();
